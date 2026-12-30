@@ -73,22 +73,22 @@ export async function onRequestPost({ request, env }) {
 
   const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
-<body style="margin:0;padding:24px;background:#f6f5f0;font-family:Arial,Helvetica,sans-serif;color:#26352a;">
+<body style="margin:0;padding:24px;background:#f6f5f0;font-family:Arial,Helvetica,sans-serif;color:#111111;">
   <table role="presentation" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;margin:auto;border-collapse:collapse;background:#ffffff;border:1px solid #e5e7df;">
-    <tr><td style="background:#285c2d;padding:24px 28px;color:#ffffff;">
+    <tr><td style="background:#14532d;padding:24px 28px;color:#ffffff;">
       <div style="font-size:21px;font-weight:bold;letter-spacing:1px;">GRASSROOTS</div>
       <div style="font-size:12px;letter-spacing:2px;margin-top:5px;">GREATER MANCHESTER</div>
     </td></tr>
     <tr><td style="padding:28px;">
-      <h1 style="font-size:23px;line-height:1.3;margin:0 0 10px;color:#285c2d;">New website enquiry</h1>
-      <p style="font-size:14px;line-height:1.6;color:#526055;margin:0 0 26px;">A new message has been submitted through your website contact form.</p>
-      <p style="font-size:12px;font-weight:bold;letter-spacing:1px;color:#af7545;margin:0 0 6px;">NAME</p>
+      <h1 style="font-size:23px;line-height:1.3;margin:0 0 10px;color:#14532d;">New website enquiry</h1>
+      <p style="font-size:14px;line-height:1.6;color:#33383a;margin:0 0 26px;">A new message has been submitted through your website contact form.</p>
+      <p style="font-size:12px;font-weight:bold;letter-spacing:1px;color:#14532d;margin:0 0 6px;">NAME</p>
       <p style="font-size:16px;margin:0 0 22px;">${safeName}</p>
-      <p style="font-size:12px;font-weight:bold;letter-spacing:1px;color:#af7545;margin:0 0 6px;">EMAIL ADDRESS</p>
+      <p style="font-size:12px;font-weight:bold;letter-spacing:1px;color:#14532d;margin:0 0 6px;">EMAIL ADDRESS</p>
       <p style="font-size:16px;margin:0 0 22px;">${safeEmail}</p>
-      <p style="font-size:12px;font-weight:bold;letter-spacing:1px;color:#af7545;margin:0 0 8px;">MESSAGE</p>
-      <div style="padding:18px;background:#f5f7f2;border-left:4px solid #af7545;font-size:15px;line-height:1.7;overflow-wrap:anywhere;">${safeMessage}</div>
-      <p style="border-top:1px solid #e5e7df;padding-top:18px;margin:26px 0 0;font-size:12px;color:#657068;">Grass Roots Greater Manchester · Website contact form notification</p>
+      <p style="font-size:12px;font-weight:bold;letter-spacing:1px;color:#14532d;margin:0 0 8px;">MESSAGE</p>
+      <div style="padding:18px;background:#f8f3e8;border-left:4px solid #ebd9b0;font-size:15px;line-height:1.7;overflow-wrap:anywhere;">${safeMessage}</div>
+      <p style="border-top:1px solid #e5e7df;padding-top:18px;margin:26px 0 0;font-size:12px;color:#33383a;">Grass Roots Greater Manchester · Website contact form notification</p>
     </td></tr>
   </table>
 </body></html>`;
